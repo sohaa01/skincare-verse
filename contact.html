@@ -1,1 +1,152 @@
-C
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact - Skincare Verse</title>
+ 
+<link href="https://fonts.googleapis.com/css2?family=Poppins&family=Playfair+Display&display=swap" rel="stylesheet">
+ 
+<style>
+ 
+body{
+background:#000;
+color:#e6c9a8;
+font-family:'Poppins', sans-serif;
+text-align:center;
+}
+ 
+.box{
+background:#1b120b;
+width:80%;
+margin:auto;
+padding:25px;
+border-radius:12px;
+}
+ 
+h1,h2{
+font-family:'Playfair Display', serif;
+color:#d8a373;
+}
+ 
+input,textarea{
+width:60%;
+padding:8px;
+border-radius:8px;
+border:none;
+margin-top:5px;
+}
+ 
+button{
+background:#6b3e26;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:25px;
+cursor:pointer;
+}
+ 
+button:hover{
+background:#a47148;
+}
+ 
+hr{
+border:1px solid #6b3e26;
+}
+ 
+/* POPUP STYLE */
+.popup{
+display:none;
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+background:#1b120b;
+color:#e6c9a8;
+padding:30px;
+border-radius:15px;
+box-shadow:0 0 20px black;
+}
+ 
+</style>
+ 
+<script>
+ 
+function home(){
+location="index.html"
+}
+ 
+function messageSent(){
+event.preventDefault();
+ 
+let msg = document.getElementById("msg").value;
+ 
+if(msg.trim()==""){
+document.getElementById("popupText").innerHTML="Please write a message.";
+}
+else{
+document.getElementById("popupText").innerHTML="Thank you! We received your message.";
+}
+ 
+document.getElementById("popup").style.display="block";
+}
+ 
+function closePopup(){
+document.getElementById("popup").style.display="none";
+}
+ 
+</script>
+ 
+</head>
+ 
+<body>
+ 
+<div class="box">
+ 
+<h1>Contact Us</h1>
+<h3>We are happy to help you</h3>
+ 
+<hr>
+ 
+<h2>Contact Information</h2>
+ 
+<p>
+Email: support@skincareverse.com<br>
+Phone: +91 9871034342<br>
+Address: Goa, India
+</p>
+ 
+<h2>Send a Message</h2>
+ 
+<form onsubmit="messageSent()">
+ 
+Name<br>
+<input type="text"><br><br>
+ 
+Email<br>
+<input type="email"><br><br>
+ 
+Message<br>
+<textarea rows="5" id="msg"></textarea><br><br>
+ 
+<button type="submit">Send</button>
+ 
+</form>
+ 
+<br>
+ 
+<button onclick="home()">Back to Home</button>
+ 
+<hr>
+ 
+<p>Made by Soha | 2026</p>
+ 
+</div>
+ 
+<!-- CENTER POPUP -->
+<div class="popup" id="popup">
+<h2>Message Status</h2>
+<p id="popupText"></p>
+<button onclick="closePopup()">OK</button>
+</div>
+ 
+</body>
+</html>
