@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Skincare Verse</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins&family=Playfair+Display&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+    background: linear-gradient(135deg,#000000,#3b2a1a,#5a3e2b);
+    font-family:'Poppins', sans-serif;
+    color:#f5e6d3;
+}
+
+center{
+    background:#1a120b;
+    width:85%;
+    margin:auto;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0px 0px 20px rgba(0,0,0,0.7);
+}
+
+h1{
+    font-size:45px;
+    letter-spacing:2px;
+    color:#e8c39e;
+    font-family:'Playfair Display', serif;
+}
+
+h3{
+    color:#d9a066;
+    font-family:'Playfair Display', serif;
+}
+
+p{
+    font-size:18px;
+}
+
+h2{
+    margin-top:30px;
+    color:#e0b88a;
+    font-family:'Playfair Display', serif;
+}
+
+table{
+    margin:auto;
+}
+
+button{
+    background:linear-gradient(45deg,#5c3a21,#8b5a2b);
+    color:white;
+    border:none;
+    padding:14px 30px;
+    font-size:16px;
+    border-radius:50px;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 4px 10px rgba(0,0,0,0.5);
+    font-family:'Poppins', sans-serif;
+}
+
+button:hover{
+    transform:translateY(-3px) scale(1.05);
+    background:linear-gradient(45deg,#a47148,#c68b59);
+    box-shadow:0 6px 15px rgba(0,0,0,0.7);
+}
+
+hr{
+    margin:30px 0;
+    border:1px solid #6b4423;
+}
+
+</style>
+
+<script>
+
+function openPage(page){
+    window.location = page;
+}
+
+setInterval(function(){
+    var t=document.getElementById("title");
+    if(t.style.color=="#ffffff"){
+        t.style.color="#e8c39e";
+    }else{
+        t.style.color="#ffffff";
+    }
+},1500);
+
+</script>
+
+</head>
+
+<body>
+
+<center>
+
+<h1 id="title">Skincare Verse</h1>
+
+<h3>Discover the best care for your skin</h3>
+
+<hr>
+
+<p>
+Welcome to Skincare Verse.  
+Here you can choose your skin type and get skincare tips.
+</p>
+
+<br>
+
+<h2>Choose Your Skin Type</h2>
+
+<table cellpadding="15">
+
+<tr>
+<td>
+<button onclick="openPage('oily.html')">Oily Skin</button>
+</td>
+
+<td>
+<button onclick="openPage('dry.html')">Dry Skin</button>
+</td>
+</tr>
+
+<tr>
+<td>
+<button onclick="openPage('acne skin.html')">Acne Skin</button>
+</td>
+
+<td>
+<button onclick="openPage('sensitive skin.html')">Sensitive Skin</button>
+</td>
+</tr>
+
+</table>
+
+<br><br>
+
+<hr>
+
+<h2>Products</h2>
+
+<p>See our recommended skincare products.</p>
+
+<button onclick="openPage('product.html')">View Products</button>
+
+<br><br><br>
+
+<hr>
+
+<h2>Contact Us</h2>
+
+<p>If you need help, contact us here.</p>
+
+<button onclick="openPage('contact.html')">Contact Us</button>
+
+<br><br><br>
+
+<hr>
+
+<p>Made by Soha | 2026</p>
+
+</center>
+
+</body>
+</html>

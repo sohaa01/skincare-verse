@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Oily Skin - Skincare Verse</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins&family=Playfair+Display&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+background:linear-gradient(135deg,#000,#3b2a1a,#5a3e2b);
+color:#f5e6d3;
+font-family:'Poppins',sans-serif;
+}
+
+center{
+background:#1a120b;
+width:85%;
+margin:auto;
+padding:25px;
+border-radius:15px;
+box-shadow:0 0 20px rgba(0,0,0,0.7);
+}
+
+h1{color:#e8c39e;font-family:'Playfair Display',serif;}
+h2{font-family:'Playfair Display',serif;}
+h3{color:#d9a066;font-family:'Playfair Display',serif;}
+
+table{
+margin:auto;
+background:#2a1a10;
+border-color:#6b4423;
+}
+
+td{padding:12px;}
+
+button{
+background:linear-gradient(45deg,#5c3a21,#8b5a2b);
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:40px;
+cursor:pointer;
+font-family:'Poppins',sans-serif;
+margin:8px auto;
+display:block;
+}
+
+button:hover{
+background:linear-gradient(45deg,#a47148,#c68b59);
+transform:scale(1.05);
+}
+
+hr{border:1px solid #6b4423;}
+
+.popup{
+display:none;
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+background:#1a120b;
+padding:25px;
+border-radius:15px;
+box-shadow:0 0 20px black;
+text-align:center;
+}
+
+</style>
+
+<script>
+
+function home(){
+location="index.html"
+}
+
+setInterval(()=>{
+let t=document.getElementById("title");
+t.style.color=t.style.color=="#fff"?"#e8c39e":"#fff";
+},1500);
+
+let tips=[
+"Drink plenty of water for healthy skin.",
+"Do not touch your face frequently.",
+"Always remove makeup before sleeping.",
+"Use sunscreen even indoors.",
+"Wash pillow covers regularly."
+];
+
+function skinTip(){
+showTip();
+document.getElementById("popup").style.display="block";
+}
+
+function showTip(){
+document.getElementById("tipText").innerHTML=
+tips[Math.floor(Math.random()*tips.length)];
+}
+
+function closePopup(){
+document.getElementById("popup").style.display="none";
+}
+
+</script>
+
+</head>
+
+<body>
+
+<center>
+
+<br>
+
+<h1 id="title">Oily Skin Care</h1>
+
+<h3>Tips for Healthy Skin</h3>
+
+<hr>
+
+<h2>Fun Fact</h2>
+
+<p>
+Oily skin produces more oil.  
+It can protect skin but may cause acne.
+</p>
+
+<br>
+
+<h2>Daily Care Tips</h2>
+
+<table border="1" width="80%">
+<tr><td>Wash your face twice a day</td></tr>
+<tr><td>Use oil free moisturizer</td></tr>
+<tr><td>Avoid heavy creams</td></tr>
+<tr><td>Use sunscreen daily</td></tr>
+<tr><td>Use blotting paper if needed</td></tr>
+</table>
+
+<br><br>
+
+<h2>Recommended Products</h2>
+
+<table border="1" width="80%">
+<tr><td>Cleanser: Neutrogena Oil Free Gel</td></tr>
+<tr><td>Toner: Plum Green Tea Toner</td></tr>
+<tr><td>Moisturizer: Ponds Light Gel</td></tr>
+<tr><td>Sunscreen: La Shield SPF 40</td></tr>
+<tr><td>Face Mask: Himalaya Clay Mask</td></tr>
+</table>
+
+<br><br>
+
+<h2>Get a Skin Tip</h2>
+
+<button onclick="skinTip()">Show Skin Tip</button>
+<button onclick="home()">Back to Home</button>
+
+<br><br>
+
+<hr>
+
+<p>Made by Soha | 2026</p>
+
+</center>
+
+<div class="popup" id="popup">
+
+<h2>Oily Skin Tip</h2>
+<p id="tipText"></p>
+
+<button onclick="showTip()">More Tips</button>
+<button onclick="closePopup()">Close</button>
+
+</div>
+
+</body>
+</html>
